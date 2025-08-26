@@ -1,1 +1,1 @@
-# moneymaking
+If you don’t know how to earn or grow your income and feel like you’re not good at anything, just look at people who [make money playing video games](https://scrambly.io/blog/how-to-earn/make-money-playing-video-games). I’m not saying it’s the only option. I just want to point out that you can earn from pretty much anything, even if you’re just a big fan of playing different games.
